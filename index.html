@@ -62,7 +62,8 @@
     .simple-lock { color: rgba(255,255,255,.8); display: flex; align-items: center; gap: 5px; font-size: 10px; white-space: nowrap; position: absolute; right: 18px; }
     .simple-lock svg { width: 13px; height: 13px; }
     .simple-empty { display: none; color: var(--simple-muted); text-align: center; padding: 28px; font-size: 13px; }
-    .simple-footer { color: var(--simple-muted); text-align: center; font-size: 10px; margin-top: 29px; }
+    .simple-footer { color: var(--simple-muted); text-align: center; font-size: 11px; margin-top: 36px; }
+    .simple-version { color: var(--simple-muted); text-align: center; font-size: 12px; margin-top: 18px; letter-spacing: 0.05em; opacity: 0.7; }
 
     .simple-modal-backdrop { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 18px; background: rgba(10,13,20,.6); opacity: 0; pointer-events: none; transition: opacity .18s ease; }
     .simple-modal-backdrop.open { opacity: 1; pointer-events: auto; }
@@ -106,6 +107,7 @@
       <main class="simple-links" id="simpleLinks" aria-live="polite"></main>
       <div class="simple-empty" id="simpleEmpty">Keine Links in dieser Kategorie.</div>
       <footer class="simple-footer">Jeder Link ist passwortgeschützt.</footer>
+      <div class="simple-version">V1.5</div>
     </div>
   </div>
 
