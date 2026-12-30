@@ -151,7 +151,7 @@
       simpleLinks.innerHTML = visible.map((video) => `
         <button class="simple-link" data-simple-video="${simpleVideos.indexOf(video)}">
           <span class="simple-youtube">${youtubeIcon}</span>
-          <span class="simple-link-copy"><span class="simple-link-title">${video.title}</span><span class="simple-link-meta">${video.info}</span></span>
+          <span class="simple-link-copy"><span class="simple-link-title">${video.title}</span></span>
           <span class="simple-lock">${lockIcon} geschützt</span>
         </button>
       `).join('');
